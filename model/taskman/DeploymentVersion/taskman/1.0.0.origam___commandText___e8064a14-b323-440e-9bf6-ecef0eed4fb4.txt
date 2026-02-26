@@ -1,0 +1,9 @@
+﻿CREATE TABLE [Priority] (
+	[Name] NVarChar(100) NULL,
+	[Order] Int NULL,
+	[Color] Int NULL,
+	[RecordCreated] DateTime NULL,
+	[RecordUpdatedBy] UniqueIdentifier NULL,
+	[Id] UniqueIdentifier NOT NULL PRIMARY KEY NONCLUSTERED,
+	[RecordCreatedBy] UniqueIdentifier NULL,
+	[RecordUpdated] DateTime NULL);

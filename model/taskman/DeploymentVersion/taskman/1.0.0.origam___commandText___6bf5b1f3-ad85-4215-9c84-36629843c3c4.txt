@@ -1,0 +1,12 @@
+﻿CREATE TABLE [Task] (
+	[Description] nvarchar(max) NULL,
+	[DueDate] DateTime NULL,
+	[Name] NVarChar(100) NOT NULL,
+	[refAssignedToId] UniqueIdentifier NULL,
+	[refStatusId] UniqueIdentifier NOT NULL,
+	[refPriorityId] UniqueIdentifier NULL,
+	[RecordCreated] DateTime NULL,
+	[RecordUpdatedBy] UniqueIdentifier NULL,
+	[Id] UniqueIdentifier NOT NULL PRIMARY KEY NONCLUSTERED,
+	[RecordCreatedBy] UniqueIdentifier NULL,
+	[RecordUpdated] DateTime NULL);

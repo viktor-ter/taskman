@@ -3,7 +3,7 @@ docker run --env-file "c:\OrigamProjects\TaskMan\Docker\taskman_Linux.env" ^
     -v "c:\OrigamProjects\TaskMan\model":/home/origam/projectData/model ^
     -v "c:\OrigamProjects\TaskMan\customAssets":/home/origam/projectData/customAssets ^
     -p 443:443 ^
-    origam/server:master-latest.linux
+    origam/server:2026.1.0.4131.linux
 
 REM After you run the above command go to https://localhost to open the client web application.
 
