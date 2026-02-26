@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<x:file
+  xmlns:x="http://schemas.origam.com/model-persistence/1.0.0"
+  xmlns:g="http://schemas.origam.com/Origam.Schema.SchemaItemGroup/6.0.0">
+  <g:group
+    x:id="dcf894c9-5d09-4fe1-ac08-a5c8879b3a35"
+    x:isFolder="true"
+    g:name="taskman"
+    g:rootItemType="DataStructure" />
+</x:file>
