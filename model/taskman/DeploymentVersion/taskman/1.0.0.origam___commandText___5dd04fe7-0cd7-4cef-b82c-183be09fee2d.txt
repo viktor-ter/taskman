@@ -1,0 +1,8 @@
+﻿ALTER TABLE [Task] ADD CONSTRAINT [FK_Task_refStatusId_Status]
+	FOREIGN KEY (
+		[refStatusId]
+	)
+
+	REFERENCES [Status] (
+		[Id]
+	);

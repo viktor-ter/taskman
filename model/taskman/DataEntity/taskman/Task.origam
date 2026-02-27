@@ -21,6 +21,8 @@
       adec:allowNulls="true"
       adec:autoIncrement="false"
       adec:dataType="UniqueIdentifier"
+      adec:defaultLookup="Priority_Name_GetId#Priority_Name_GetId/1aef0878-b497-423b-96e7-6a0019d468e1"
+      adec:defaultValue="Priority_Mid#Priority_Mid/11d9de16-e95c-4ffe-be43-4aad1b249b44"
       adec:excludeFromAllFields="false"
       fmi:excludeFromAuditing="false"
       adec:foreignKeyEntity="Priority#Priority/418d24fa-8b45-4dcb-97d9-380ab02aa9ec"
@@ -30,6 +32,24 @@
       adec:label="Priority"
       fmi:mappedColumnName="refPriorityId"
       asi:name="refPriorityId"
+      adec:onCopyAction="Copy"
+      adec:xmlMappingType="Attribute" />
+    <fmi:DataEntityColumn
+      asi:abstract="false"
+      adec:allowNulls="false"
+      adec:autoIncrement="false"
+      adec:dataType="UniqueIdentifier"
+      adec:defaultLookup="Status_Name_GetId#Status_Name_GetId/dc67e247-6760-4ced-ba18-a96ff59c4209"
+      adec:defaultValue="Status_New#Status_New/e27d8a1c-5695-47b1-aaff-15579d5d8915"
+      adec:excludeFromAllFields="false"
+      fmi:excludeFromAuditing="false"
+      adec:foreignKeyEntity="Status#Status/d3c03206-b68d-4bfc-8ae7-d6a8426f0d62"
+      adec:foreignKeyField="Id#IOrigamEntity2/Id/c54413b6-eb88-49c8-a7ff-3bb942c1984e"
+      x:id="6e23a183-a66c-455c-a61d-fe8754a2eafb"
+      adec:isPrimaryKey="false"
+      adec:label="Status"
+      fmi:mappedColumnName="refStatusId"
+      asi:name="refStatusId"
       adec:onCopyAction="Copy"
       adec:xmlMappingType="Attribute" />
     <fmi:DataEntityColumn
@@ -71,6 +91,23 @@
       adec:label="Due date"
       fmi:mappedColumnName="DueDate"
       asi:name="DueDate"
+      adec:onCopyAction="Copy"
+      adec:xmlMappingType="Attribute" />
+    <fmi:DataEntityColumn
+      asi:abstract="false"
+      adec:allowNulls="true"
+      adec:autoIncrement="false"
+      adec:dataType="UniqueIdentifier"
+      adec:defaultLookup="BusinessPartner_Name_GetId#BusinessPartner_Name_GetId/83860c49-14f1-4de1-a64e-e5bdc0988f6d"
+      adec:excludeFromAllFields="false"
+      fmi:excludeFromAuditing="false"
+      adec:foreignKeyEntity="BusinessPartner#BusinessPartner/457a4391-e94f-424c-89d0-dc3804121ce6"
+      adec:foreignKeyField="Id#IOrigamEntity/Id/2fdc34b8-fe8b-4353-aa84-92bb5d768370"
+      x:id="b34eefd7-1ee3-4eab-b0d7-351fc6e75b9c"
+      adec:isPrimaryKey="false"
+      adec:label="Assigned to"
+      fmi:mappedColumnName="refAssignedToId"
+      asi:name="refAssignedToId"
       adec:onCopyAction="Copy"
       adec:xmlMappingType="Attribute" />
     <sia:ancestor

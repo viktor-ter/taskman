@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<x:file
+  xmlns:x="http://schemas.origam.com/model-persistence/1.0.0"
+  xmlns:g="http://schemas.origam.com/Origam.Schema.SchemaItemGroup/6.0.0">
+  <g:group
+    x:id="2a1a97c9-a239-47da-b552-42f0bdb5c2bc"
+    x:isFolder="true"
+    g:name="Lookups"
+    g:rootItemType="DataStructure" />
+</x:file>

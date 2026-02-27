@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<x:file
+  xmlns:x="http://schemas.origam.com/model-persistence/1.0.0"
+  xmlns:adec="http://schemas.origam.com/Origam.Schema.EntityModel.AbstractDataEntityColumn/6.0.0"
+  xmlns:asi="http://schemas.origam.com/Origam.Schema.AbstractSchemaItem/6.0.0"
+  xmlns:ecr="http://schemas.origam.com/Origam.Schema.EntityModel.EntityColumnReference/6.0.0"
+  xmlns:ef="http://schemas.origam.com/Origam.Schema.EntityModel.EntityFilter/6.0.0"
+  xmlns:fc1="http://schemas.origam.com/Origam.Schema.EntityModel.FunctionCall/6.0.0"
+  xmlns:fcp="http://schemas.origam.com/Origam.Schema.EntityModel.FunctionCallParameter/6.0.0">
+  <ef:EntityFilter
+    asi:abstract="true"
+    x:id="e3a297cb-f8bd-4be9-8015-c9d4e53c89b3"
+    asi:name="GetUsersOnly"
+    x:parentId="457a4391-e94f-424c-89d0-dc3804121ce6">
+    <fc1:DataEntityColumn
+      asi:abstract="true"
+      adec:allowNulls="true"
+      adec:autoIncrement="false"
+      adec:dataType="Boolean"
+      adec:excludeFromAllFields="false"
+      fc1:forceDatabaseCalculation="false"
+      fc1:function="NotEqual#NotEqual/4da95828-d10e-4224-8461-debfa6284dfd"
+      x:id="9b2b9857-8269-490e-a47c-900781e806aa"
+      adec:isPrimaryKey="false"
+      asi:name="NotEqual"
+      adec:onCopyAction="Copy"
+      adec:xmlMappingType="Attribute">
+      <fcp:FunctionCallParameter
+        asi:abstract="true"
+        x:id="653d499c-c6ed-4ecd-9d71-c43c44ad8c5b"
+        asi:name="Left"
+        fcp:parameter="Left#NotEqual/Left/a85bea50-ed47-4db4-937a-7bcdddee61fe">
+        <ecr:EntityColumnReference
+          asi:abstract="true"
+          ecr:field="UserEmail#BusinessPartner/UserEmail/9c3c1729-7779-4784-a5ba-a1144dc21426"
+          x:id="a68e62c2-e01b-4137-b2b7-7e9f13532452"
+          asi:name="UserEmail" />
+      </fcp:FunctionCallParameter>
+      <fcp:FunctionCallParameter
+        asi:abstract="true"
+        x:id="9e00d44c-5f55-438f-a04c-06093c25a326"
+        asi:name="Right"
+        fcp:parameter="Right#NotEqual/Right/437f1b6e-3fee-44cf-9954-e0e4e816d80e" />
+    </fc1:DataEntityColumn>
+  </ef:EntityFilter>
+</x:file>

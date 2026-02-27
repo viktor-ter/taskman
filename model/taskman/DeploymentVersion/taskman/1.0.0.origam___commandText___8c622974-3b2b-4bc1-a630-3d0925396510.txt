@@ -1,0 +1,5 @@
+﻿INSERT INTO OrigamApplicationRole (Id, Name, Description, IsSystemRole , RecordCreated)
+VALUES ('307d3fb7-409a-4023-a0c0-d6fff7bf8838', 'FRM_Priority', '', 1, getdate())
+-- add to the built-in SuperUser role
+INSERT INTO OrigamRoleOrigamApplicationRole (Id, refOrigamRoleId, refOrigamApplicationRoleId, RecordCreated, IsFormReadOnly, IsInitialScreen)
+VALUES (newid(), 'e0ad1a0b-3e05-4b97-be38-12ff63e7f2f2', '307d3fb7-409a-4023-a0c0-d6fff7bf8838', getdate(), 0, 0)

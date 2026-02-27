@@ -1,0 +1,8 @@
+﻿ALTER TABLE [Task] ADD CONSTRAINT [FK_Task_refPriorityId_Priority]
+	FOREIGN KEY (
+		[refPriorityId]
+	)
+
+	REFERENCES [Priority] (
+		[Id]
+	);

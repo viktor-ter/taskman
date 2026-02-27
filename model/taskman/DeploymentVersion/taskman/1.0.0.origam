@@ -13,10 +13,50 @@
     dv:version="1.0.0">
     <scusa:DeploymentUpdateScriptActivity
       asi:abstract="false"
+      ausa:activityOrder="90"
+      scusa:commandText="-***-ExternalFile:1.0.0.origam___commandText___0a5e40e3-af61-4923-93bf-11c6ef6a0c83.txt"
+      x:id="0a5e40e3-af61-4923-93bf-11c6ef6a0c83"
+      asi:name="00090_AddRole_FRM_Task"
+      scusa:platform="MsSql"
+      scusa:service="DataService#DataService/bbd7bd32-d40b-441a-bb5b-0b0fa89169d4" />
+    <scusa:DeploymentUpdateScriptActivity
+      asi:abstract="false"
+      ausa:activityOrder="40"
+      scusa:commandText="-***-ExternalFile:1.0.0.origam___commandText___5a236fe4-49a5-4635-b31e-d6c53ae621b4.txt"
+      x:id="5a236fe4-49a5-4635-b31e-d6c53ae621b4"
+      asi:name="00040_Database_Entity_FK_Task_refAssignedToId_BusinessPartner"
+      scusa:platform="MsSql"
+      scusa:service="DataService#DataService/bbd7bd32-d40b-441a-bb5b-0b0fa89169d4" />
+    <scusa:DeploymentUpdateScriptActivity
+      asi:abstract="false"
+      ausa:activityOrder="50"
+      scusa:commandText="-***-ExternalFile:1.0.0.origam___commandText___5dd04fe7-0cd7-4cef-b82c-183be09fee2d.txt"
+      x:id="5dd04fe7-0cd7-4cef-b82c-183be09fee2d"
+      asi:name="00050_Database_Entity_FK_Task_refStatusId_Status"
+      scusa:platform="MsSql"
+      scusa:service="DataService#DataService/bbd7bd32-d40b-441a-bb5b-0b0fa89169d4" />
+    <scusa:DeploymentUpdateScriptActivity
+      asi:abstract="false"
       ausa:activityOrder="30"
       scusa:commandText="-***-ExternalFile:1.0.0.origam___commandText___6bf5b1f3-ad85-4215-9c84-36629843c3c4.txt"
       x:id="6bf5b1f3-ad85-4215-9c84-36629843c3c4"
       asi:name="00030_Database_Entity_Task"
+      scusa:platform="MsSql"
+      scusa:service="DataService#DataService/bbd7bd32-d40b-441a-bb5b-0b0fa89169d4" />
+    <scusa:DeploymentUpdateScriptActivity
+      asi:abstract="false"
+      ausa:activityOrder="60"
+      scusa:commandText="-***-ExternalFile:1.0.0.origam___commandText___6d62462d-e523-44c2-81de-d91a85209dfe.txt"
+      x:id="6d62462d-e523-44c2-81de-d91a85209dfe"
+      asi:name="00060_Database_Entity_FK_Task_refPriorityId_Priority"
+      scusa:platform="MsSql"
+      scusa:service="DataService#DataService/bbd7bd32-d40b-441a-bb5b-0b0fa89169d4" />
+    <scusa:DeploymentUpdateScriptActivity
+      asi:abstract="false"
+      ausa:activityOrder="70"
+      scusa:commandText="-***-ExternalFile:1.0.0.origam___commandText___8c622974-3b2b-4bc1-a630-3d0925396510.txt"
+      x:id="8c622974-3b2b-4bc1-a630-3d0925396510"
+      asi:name="00070_AddRole_FRM_Priority"
       scusa:platform="MsSql"
       scusa:service="DataService#DataService/bbd7bd32-d40b-441a-bb5b-0b0fa89169d4" />
     <scusa:DeploymentUpdateScriptActivity
@@ -33,6 +73,14 @@
       scusa:commandText="-***-ExternalFile:1.0.0.origam___commandText___e8064a14-b323-440e-9bf6-ecef0eed4fb4.txt"
       x:id="e8064a14-b323-440e-9bf6-ecef0eed4fb4"
       asi:name="00020_Database_Entity_Priority"
+      scusa:platform="MsSql"
+      scusa:service="DataService#DataService/bbd7bd32-d40b-441a-bb5b-0b0fa89169d4" />
+    <scusa:DeploymentUpdateScriptActivity
+      asi:abstract="false"
+      ausa:activityOrder="80"
+      scusa:commandText="-***-ExternalFile:1.0.0.origam___commandText___eab91640-5659-4c35-a853-77730fdd88b8.txt"
+      x:id="eab91640-5659-4c35-a853-77730fdd88b8"
+      asi:name="00080_AddRole_FRM_Status"
       scusa:platform="MsSql"
       scusa:service="DataService#DataService/bbd7bd32-d40b-441a-bb5b-0b0fa89169d4" />
   </dv:DeploymentVersion>

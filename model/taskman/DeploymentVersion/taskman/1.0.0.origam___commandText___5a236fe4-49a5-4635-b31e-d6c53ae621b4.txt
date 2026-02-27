@@ -1,0 +1,8 @@
+﻿ALTER TABLE [Task] ADD CONSTRAINT [FK_Task_refAssignedToId_BusinessPartner]
+	FOREIGN KEY (
+		[refAssignedToId]
+	)
+
+	REFERENCES [BusinessPartner] (
+		[Id]
+	);

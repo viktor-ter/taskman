@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<x:file
+  xmlns:x="http://schemas.origam.com/model-persistence/1.0.0"
+  xmlns:adl="http://schemas.origam.com/Origam.Schema.LookupModel.AbstractDataLookup/6.0.0"
+  xmlns:asi="http://schemas.origam.com/Origam.Schema.AbstractSchemaItem/6.0.0"
+  xmlns:dsdl="http://schemas.origam.com/Origam.Schema.LookupModel.DataServiceDataLookup/6.0.0">
+  <dsdl:DataLookup
+    asi:abstract="false"
+    adl:alwaysAllowReturnToForm="false"
+    x:id="83860c49-14f1-4de1-a64e-e5bdc0988f6d"
+    adl:isFilteredServerside="false"
+    adl:isTree="false"
+    adl:listDataStructure="LookupBusinessPartner_Name_GetId#LookupBusinessPartner_Name_GetId/acb71bdf-c78f-4019-919c-386fb896e191"
+    adl:listDisplayMember="Name"
+    adl:listValueMember="Id"
+    asi:name="BusinessPartner_Name_GetId"
+    adl:searchByFirstColumnOnly="false"
+    adl:suppressEmptyColumns="false"
+    adl:valueDataStructure="LookupBusinessPartner_Name_GetId#LookupBusinessPartner_Name_GetId/acb71bdf-c78f-4019-919c-386fb896e191"
+    adl:valueDisplayMember="Name"
+    adl:valueMethod="GetId#LookupBusinessPartner_Name_GetId/GetId/30343df3-893f-4a82-95d6-000ced31856a"
+    adl:valueValueMember="Id" />
+</x:file>

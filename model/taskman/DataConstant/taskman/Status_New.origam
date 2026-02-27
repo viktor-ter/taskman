@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<x:file
+  xmlns:x="http://schemas.origam.com/model-persistence/1.0.0"
+  xmlns:asi="http://schemas.origam.com/Origam.Schema.AbstractSchemaItem/6.0.0"
+  xmlns:dc="http://schemas.origam.com/Origam.Schema.EntityModel.DataConstant/6.0.0">
+  <dc:DataConstant
+    asi:abstract="false"
+    dc:dataType="UniqueIdentifier"
+    x:id="e27d8a1c-5695-47b1-aaff-15579d5d8915"
+    dc:lookup="Status_Name_GetId#Status_Name_GetId/dc67e247-6760-4ced-ba18-a96ff59c4209"
+    asi:name="Status_New"
+    dc:userDefinable="false"
+    dc:value="f876c184-920a-4f28-b158-43c3154872b7" />
+</x:file>

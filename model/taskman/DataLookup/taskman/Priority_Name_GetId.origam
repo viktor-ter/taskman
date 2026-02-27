@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<x:file
+  xmlns:x="http://schemas.origam.com/model-persistence/1.0.0"
+  xmlns:adl="http://schemas.origam.com/Origam.Schema.LookupModel.AbstractDataLookup/6.0.0"
+  xmlns:asi="http://schemas.origam.com/Origam.Schema.AbstractSchemaItem/6.0.0"
+  xmlns:dsdl="http://schemas.origam.com/Origam.Schema.LookupModel.DataServiceDataLookup/6.0.0">
+  <dsdl:DataLookup
+    asi:abstract="false"
+    adl:alwaysAllowReturnToForm="false"
+    x:id="1aef0878-b497-423b-96e7-6a0019d468e1"
+    adl:isFilteredServerside="false"
+    adl:isTree="false"
+    adl:listDataStructure="LookupPriority_Name_GetId#LookupPriority_Name_GetId/1fad00c5-27b7-4cab-884f-bc62d24a92e7"
+    adl:listDisplayMember="Name"
+    adl:listSortSet="ByOrder#LookupPriority_Name_GetId/ByOrder/2d79fc4b-bfce-4f75-91ce-2cf91dd64690"
+    adl:listValueMember="Id"
+    asi:name="Priority_Name_GetId"
+    adl:searchByFirstColumnOnly="false"
+    adl:suppressEmptyColumns="false"
+    adl:valueDataStructure="LookupPriority_Name_GetId#LookupPriority_Name_GetId/1fad00c5-27b7-4cab-884f-bc62d24a92e7"
+    adl:valueDisplayMember="Name"
+    adl:valueMethod="GetId#LookupPriority_Name_GetId/GetId/6c262d2f-f3f5-4c6b-9b5a-bb8cc81a9f42"
+    adl:valueValueMember="Id" />
+</x:file>
